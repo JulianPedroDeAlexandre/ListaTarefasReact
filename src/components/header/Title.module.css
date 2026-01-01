@@ -1,0 +1,9 @@
+.titleHeader{
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: var(--nms-blue);
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.6);
+    margin-bottom: 30px;
+    text-align: center;
+}

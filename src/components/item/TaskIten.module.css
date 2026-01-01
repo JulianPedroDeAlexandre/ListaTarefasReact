@@ -1,0 +1,48 @@
+.taskListSection {
+    background: var(--nms-panel);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--nms-border);
+    border-radius: 2px;
+    /* Menos arredondado, mais técnico */
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+}
+
+.titleTask {
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: var(--nms-blue);
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.6);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.containerButtonsTwo button {
+    margin: 10px;
+}
+
+.containerButtonsTwo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.btCompleted, .btPending, .btAll{
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 1px solid var(--nms-blue);
+    background: transparent;
+    color: var(--nms-blue);
+    height: 25px;
+    width: 150px;
+    /* padding: 10px; */
+    text-align: center;
+    border-radius: 2px;
+    font-size: 12px;
+}
